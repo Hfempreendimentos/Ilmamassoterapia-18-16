@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fonte personalizada para títulos */
+@font-face {
+  font-family: 'TitulosCustom';
+  src: url('./fonts/TitulosFont.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fonte Poppins para títulos */
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Fonte personalizada para títulos principais */
+.font-titulos {
+  font-family: 'TitulosCustom', 'Poppins', sans-serif;
+}
+
+/* Fonte Inter para textos */
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Suavização de rolagem */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Customização de scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f4c8af;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e9b79b;
+}
+
+/* Animações suaves */
+* {
+  transition: all 0.3s ease;
+}
+
+/* Remover transições dos vídeos */
+video {
+  transition: none !important;
+}
+
+video * {
+  transition: none !important;
+}
